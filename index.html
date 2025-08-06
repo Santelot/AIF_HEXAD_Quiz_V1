@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Jugador</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hud-background">
+        <canvas id="particle-canvas"></canvas>
+    </div>
+    <div class="main-container">
+        <!-- Pantalla de Inicio -->
+        <div id="start-screen" class="screen active">
+            <div class="hud-panel">
+                <h1 class="title">Analizador de Perfil de jugador</h1>
+                <p class="subtitle">Descubre qué tipo de jugador eres. Elige una modalidad para comenzar.</p>
+                <div class="start-options">
+                    <button id="start-detailed-btn" class="hud-button">[ Test Detallado (24 preguntas) ]</button>
+                    <button id="start-brief-btn" class="hud-button">[ Test Breve (12 preguntas) ]</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pantalla del Quiz -->
+        <div id="quiz-screen" class="screen">
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <div class="hud-panel question-panel">
+                <h2 id="question-text">Aquí va la pregunta o afirmación.</h2>
+            </div>
+            <p class="likert-instruction">¿Qué tanto te describe esta frase?</p>
+            <div id="likert-scale-container">
+                <!-- Los botones de la escala Likert se generarán aquí -->
+            </div>
+        </div>
+
+        <!-- Pantalla de Resultados -->
+        <div id="results-screen" class="screen">
+            <div class="hud-panel results-title-panel">
+                <h1 class="title">Perfil de Jugador Identificado</h1>
+            </div>
+            <div class="results-layout">
+                <div class="chart-container hud-panel">
+                    <canvas id="results-chart"></canvas>
+                </div>
+                <div id="profile-summary-container">
+                    <!-- Las tarjetas de perfil se generarán aquí -->
+                </div>
+            </div>
+             <button id="restart-btn" class="hud-button">[ Realizar Otro Análisis ]</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
